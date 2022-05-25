@@ -64,9 +64,9 @@
 - '내 예약' 페이지에서 체크인,체크아웃,결제 정보 등이 보여지고
 - 예약취소: 버튼을 누르면 예약 목록에서 사라진다.
 
-### 도메인
+### 테이블 연관관계
+![image](https://user-images.githubusercontent.com/59153422/170273796-e5a9f7a9-05cc-48a5-b3ff-caefa9df1f5d.png)
 
-- 회원: 
 
 
 **TODO**
