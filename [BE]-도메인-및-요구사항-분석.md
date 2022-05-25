@@ -65,7 +65,7 @@
 - 예약취소: 버튼을 누르면 예약 목록에서 사라진다.
 
 ### 테이블 연관관계
-![image](https://user-images.githubusercontent.com/59153422/170296030-5f81c34a-2bee-4ca5-bcda-cecf444e5950.png)
+![image](https://user-images.githubusercontent.com/59153422/170309297-f6939170-0416-4f13-a471-fd207122208f.png)
 
 
 
